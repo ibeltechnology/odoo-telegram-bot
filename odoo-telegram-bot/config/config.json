@@ -1,0 +1,19 @@
+{
+    "odoo": {
+        "url": "http://localhost:8069",
+        "api_key": "votre_cle_api",
+        "database": "votre_db"
+    },
+    "telegram": {
+        "token": "votre_token_telegram_bot"
+    },
+    "deepseek": {
+        "api_key": "votre_cle_deepseek",
+        "base_url": "https://api.deepseek.com/v1",
+        "model": "deepseek-chat"
+    },
+    "fastapi": {
+        "host": "0.0.0.0",
+        "port": 8000
+    }
+}
